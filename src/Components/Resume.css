@@ -1,0 +1,32 @@
+.resume-container{
+    padding:60px 0;
+    text-align:center;
+}
+
+.resume-container p{
+    margin:20px 0 35px;
+    color:#555;
+}
+
+.resume-frame{
+    width:100%;
+    height:700px;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.resume-btn{
+    margin-top:30px;
+    padding:15px 30px;
+    border:none;
+    background:#5b4bdb;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:.3s;
+}
+.resume-btn:hover{
+    background:#4634d4;
+}

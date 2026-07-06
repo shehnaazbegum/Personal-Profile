@@ -1,0 +1,88 @@
+.about-container{
+    padding:60px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    color:#5b4bdb;
+    margin-bottom:40px;
+}
+
+.about-intro{
+    max-width:900px;
+    margin:0 auto 60px;
+    text-align:center;
+    line-height:1.8;
+    color:#555;
+    font-size:18px;
+}
+
+.education-section h3,
+.achievement-section h3{
+    text-align:center;
+    margin-bottom:35px;
+    color:#333;
+    font-size:30px;
+}
+
+.timeline{
+    max-width:1500px;
+    margin:50px auto 0;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.timeline-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.timeline-card:hover{
+    transform:translateY(-8px);
+}
+
+.timeline-card h4{
+    color:#5b4bdb;
+    margin-bottom:10px;
+}
+
+.timeline-card span{
+    color:#888;
+    font-size:14px;
+}
+
+.achievement-grid{
+    max-width:1500px;
+    margin:50px auto 0;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.achievement-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.achievement-card:hover{
+    transform:translateY(-8px);
+    background:#f6f2ff;
+}
+
+.achievement-card h4{
+    color:#7c3aed;
+    margin-bottom:15px;
+}
+
+.achievement-card p{
+    line-height:1.7;
+    color:#555;
+}
